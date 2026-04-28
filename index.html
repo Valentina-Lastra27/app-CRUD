@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD Usuarios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Gestor de Usuarios</h1>
+
+  <!-- formulario -->
+  <section>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="text" id="apellido" placeholder="Apellido">
+    <button onclick="crearUsuario()">Crear</button>
+    <p id="mensaje"></p>
+  </section>
+
+  <hr>
+
+  <!-- LISTA -->
+  <section>
+    <button onclick="cargarUsuarios()">Cargar usuarios</button>
+    <ul id="lista"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
